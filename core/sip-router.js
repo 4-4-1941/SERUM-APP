@@ -60,6 +60,7 @@ async function renderView(view) {
   if (view === "dashboard") renderDashboard();
   if (view === "cases") renderCases();
   if (view === "simulacro") renderSimulacro();
+  if (view === "enam") renderEnam();
   if (view === "glossary") renderGlossary();
   if (view === "norms") renderNorms();
   if (view === "priorityNorms") renderPriorityNorms();
