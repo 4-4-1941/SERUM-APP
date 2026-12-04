@@ -95,11 +95,10 @@ function enamPantallaInicio() {
   const pct = Math.round(100 * prog.contestadas.length / enamPreguntasTotales());
   const por = enamEstadisticas(prog);
   const datosTorta = Object.keys(por).map(e => ({ eje: e, valor: por[e].total - por[e].ok }));
-  const bloqueEstad = Object.keys(por).length
-    ? `<section class="panel" style="margin-top:14px"><h3 class="section-title">Dónde fallas por eje temático</h3>
-         ${enamTorta(datosTorta)}
-         <div style="margin-top:12px">${enamTablaEjes(por)}</div></section>`
-    : "";
+  const hayDatos = Object.keys(por).length > 0;
+  const bloqueEstad = `<section class="panel" style="margin-top:14px"><h3 class="section-title">Dónde fallas por eje temático</h3>
+         ${hayDatos ? enamTorta(datosTorta) : `<p class="label">Aún no hay respuestas registradas. Completa un bloque para ver la distribución de fallos por eje.</p>`}
+         ${hayDatos ? `<div style="margin-top:12px">${enamTablaEjes(por)}</div>` : ""}</section>`;
   const botones = ENAM_OPCIONES.map(n => {
     const min = Math.round(n * ENAM_SEG_POR_PREGUNTA / 60);
     return `<button type="button" class="action-btn enam-bloque" data-n="${n}" style="margin:6px 6px 6px 0">${n} preguntas · ${min} min</button>`;
@@ -226,4 +225,4 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-    }
+}
