@@ -91,34 +91,43 @@ function enamMostrar() {
   const marcada = enamMarcadas[enamIdx];
   const burbujas = p.alternativas.map((t, k) => {
     const sel = marcada === k ? " selected" : "";
-    return `<button type="button" class="answer-bubble${sel}" data-opt="${k}" aria-pressed="${marcada === k}" aria-label="Opción ${"ABCD"[k]}">${"ABCD"[k]}</button>`;
+    return `<div class="enam-op${sel}" data-opt="${k}" role="button" tabindex="0" aria-pressed="${marcada === k}">
+      <span class="answer-bubble${sel}" aria-hidden="true">${"ABCD"[k]}</span>
+      <span class="enam-txt">${t}</span></div>`;
   }).join("");
   const texto = marcada === null ? "Sin marcar" : "Marcaste " + "ABCD"[marcada];
   const ultima = enamIdx === enamCola.length - 1;
   root.innerHTML = `
+    <style>
+      .enam-opciones{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+      .enam-op{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid #0003;border-radius:12px;cursor:pointer}
+      .enam-op.selected{background:#0001}
+      .enam-txt{font-size:16px;line-height:1.4}
+    </style>
     <section class="card" style="display:flex;justify-content:space-between;align-items:center;gap:8px">
       <span class="label">Tiempo <strong id="enam-tiempo">${enamFmt(enamTiempo)}</strong></span>
       <span class="label">${enamIdx + 1} / ${enamCola.length}</span>
     </section>
     <section class="card">
-      <div class="label" style="font-size:12px">${p.fuente}</div>
       <p style="font-size:16px;line-height:1.5;margin:8px 0 14px">${p.pregunta}</p>
-      <div class="answer-bubbles">${burbujas}</div>
+      <div class="enam-opciones">${burbujas}</div>
       <p class="label enam-estado" style="margin-top:10px">${texto}</p>
       <button id="enam-sig" class="action-btn" type="button" style="margin-top:12px">${ultima ? "Confirmar y finalizar" : "Confirmar y siguiente →"}</button>
       <p class="label" style="margin-top:10px;font-size:13px">Puedes cambiar la alternativa hasta que toques este botón. El resultado se muestra al finalizar.</p>
     </section>`;
-  root.querySelectorAll(".answer-bubble").forEach(b => b.addEventListener("click", () => enamMarcar(+b.dataset.opt)));
+  root.querySelectorAll(".enam-op").forEach(b => b.addEventListener("click", () => enamMarcar(+b.dataset.opt)));
   document.getElementById("enam-sig").addEventListener("click", enamConfirmar);
 }
 
 function enamMarcar(k) {
   if (enamConfirmadas[enamIdx]) return;
   enamMarcadas[enamIdx] = k;
-  root.querySelectorAll(".answer-bubble").forEach(b => {
+  root.querySelectorAll(".enam-op").forEach(b => {
     const on = +b.dataset.opt === k;
     b.classList.toggle("selected", on);
     b.setAttribute("aria-pressed", String(on));
+    const c = b.querySelector(".answer-bubble");
+    if (c) c.classList.toggle("selected", on);
   });
   const estado = root.querySelector(".enam-estado");
   if (estado) estado.textContent = "Marcaste " + "ABCD"[k];
@@ -162,4 +171,5 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-}
+  }
+    
