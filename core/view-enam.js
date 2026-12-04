@@ -95,6 +95,14 @@ function enamPantallaInicio() {
   const pct = Math.round(100 * prog.contestadas.length / enamPreguntasTotales());
   const por = enamEstadisticas(prog);
   const datosTorta = Object.keys(por).map(e => ({ eje: e, valor: por[e].total - por[e].ok }));
+  const pesos = {};
+  enamBanco.forEach(x => { const e = x.eje || "Sin eje"; pesos[e] = (pesos[e] || 0) + 1; });
+  const filasBlueprint = Object.keys(pesos).sort().map(e =>
+    `<tr><td>${e}</td><td style="text-align:right">${pesos[e]}</td><td style="text-align:right"><strong>${(100 * pesos[e] / enamBanco.length).toFixed(1)} %</strong></td></tr>`).join("");
+  const bloqueBlueprint = `<section class="panel" style="margin-top:14px"><h3 class="section-title">Blueprint ENAM · peso por eje</h3>
+    <table style="width:100%;font-size:14px;border-collapse:collapse">
+    <tr><th style="text-align:left">Competencia</th><th style="text-align:right">Preguntas</th><th style="text-align:right">Peso</th></tr>${filasBlueprint}</table>
+    <p class="label" style="font-size:12px;margin-top:8px">Clasificación por IA pendiente de revisión humana.</p></section>`;
   const hayDatos = Object.keys(por).length > 0;
   const bloqueEstad = `<section class="panel" style="margin-top:14px"><h3 class="section-title">Dónde fallas por eje temático</h3>
          ${hayDatos ? enamTorta(datosTorta) : `<p class="label">Aún no hay respuestas registradas. Completa un bloque para ver la distribución de fallos por eje.</p>`}
@@ -113,6 +121,7 @@ function enamPantallaInicio() {
       <p>Elige el tamaño del bloque. Puedes cambiar la alternativa hasta confirmarla. El resultado se muestra al finalizar.</p>
       <div>${botones}</div>
     </section>
+    ${bloqueBlueprint}
     ${bloqueEstad}`;
   root.querySelectorAll(".enam-bloque").forEach(b => b.addEventListener("click", () => enamIniciar(+b.dataset.n)));
 }
@@ -225,4 +234,4 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-}
+          }
