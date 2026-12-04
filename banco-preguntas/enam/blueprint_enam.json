@@ -1,1 +1,127 @@
-
+{
+ "version": "2026-12-04",
+ "criterio": "Clasificación por palabras clave sobre las 7 competencias de serie4.pdf. Pendiente de revisión humana.",
+ "total_preguntas": 1443,
+ "peso_por_eje": {
+  "Salud pública": 7.1,
+  "Patologías quirúrgicas": 14.2,
+  "Patologías pediátricas de baja complejidad": 11.4,
+  "Patologías gineco-obstétricas": 14.4,
+  "Atención inicial y emergencias": 4.4,
+  "Patologías clínicas de baja complejidad": 48.0,
+  "Entrevista clínica y comunicación": 0.6
+ },
+ "preguntas_por_examen": {
+  "Examen 05/06/2021": {
+   "preguntas": 180,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 46.1,
+    "Patologías quirúrgicas": 16.1,
+    "Salud pública": 7.2,
+    "Atención inicial y emergencias": 2.8,
+    "Patologías gineco-obstétricas": 10.6,
+    "Patologías pediátricas de baja complejidad": 16.1,
+    "Entrevista clínica y comunicación": 1.1
+   }
+  },
+  "Examen 05/07/2026": {
+   "preguntas": 179,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 48.0,
+    "Patologías gineco-obstétricas": 18.4,
+    "Patologías pediátricas de baja complejidad": 10.1,
+    "Patologías quirúrgicas": 12.3,
+    "Salud pública": 7.8,
+    "Atención inicial y emergencias": 3.4
+   }
+  },
+  "Examen 12/10/2025": {
+   "preguntas": 177,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 52.0,
+    "Patologías quirúrgicas": 15.3,
+    "Patologías pediátricas de baja complejidad": 10.2,
+    "Atención inicial y emergencias": 2.3,
+    "Salud pública": 7.9,
+    "Patologías gineco-obstétricas": 12.4
+   }
+  },
+  "Examen 12/10/2025 preinternos": {
+   "preguntas": 21,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 52.4,
+    "Patologías gineco-obstétricas": 14.3,
+    "Patologías pediátricas de baja complejidad": 14.3,
+    "Patologías quirúrgicas": 14.3,
+    "Salud pública": 4.8
+   }
+  },
+  "Examen 17/03/2024": {
+   "preguntas": 178,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 44.4,
+    "Patologías quirúrgicas": 15.2,
+    "Patologías pediátricas de baja complejidad": 12.4,
+    "Patologías gineco-obstétricas": 16.9,
+    "Salud pública": 3.9,
+    "Atención inicial y emergencias": 6.2,
+    "Entrevista clínica y comunicación": 1.1
+   }
+  },
+  "Examen 25/04/2021": {
+   "preguntas": 180,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 46.1,
+    "Salud pública": 5.6,
+    "Patologías pediátricas de baja complejidad": 14.4,
+    "Atención inicial y emergencias": 4.4,
+    "Patologías quirúrgicas": 13.9,
+    "Patologías gineco-obstétricas": 13.9,
+    "Entrevista clínica y comunicación": 1.7
+   }
+  },
+  "Examen 26/04/2026": {
+   "preguntas": 177,
+   "peso": {
+    "Salud pública": 10.7,
+    "Patologías quirúrgicas": 15.3,
+    "Patologías pediátricas de baja complejidad": 7.3,
+    "Patologías gineco-obstétricas": 13.6,
+    "Atención inicial y emergencias": 5.1,
+    "Patologías clínicas de baja complejidad": 48.0
+   }
+  },
+  "Examen 29/08/2021": {
+   "preguntas": 180,
+   "peso": {
+    "Patologías clínicas de baja complejidad": 50.6,
+    "Patologías pediátricas de baja complejidad": 7.8,
+    "Salud pública": 7.8,
+    "Atención inicial y emergencias": 7.2,
+    "Patologías quirúrgicas": 13.3,
+    "Patologías gineco-obstétricas": 13.3
+   }
+  },
+  "Examen 30/03/2025": {
+   "preguntas": 171,
+   "peso": {
+    "Atención inicial y emergencias": 4.1,
+    "Patologías clínicas de baja complejidad": 48.0,
+    "Patologías quirúrgicas": 12.3,
+    "Patologías gineco-obstétricas": 16.4,
+    "Patologías pediátricas de baja complejidad": 12.9,
+    "Salud pública": 5.8,
+    "Entrevista clínica y comunicación": 0.6
+   }
+  }
+ },
+ "confianza_baja_por_eje": {
+  "Patologías quirúrgicas": 130,
+  "Patologías clínicas de baja complejidad": 490,
+  "Patologías pediátricas de baja complejidad": 87,
+  "Patologías gineco-obstétricas": 59,
+  "Salud pública": 53,
+  "Atención inicial y emergencias": 27,
+  "Entrevista clínica y comunicación": 8
+ }
+}
