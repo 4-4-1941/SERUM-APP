@@ -89,48 +89,49 @@ function enamIniciar(n) {
 function enamMostrar() {
   const p = enamCola[enamIdx];
   const marcada = enamMarcadas[enamIdx];
-  const burbujas = p.alternativas.map((t, k) => {
-    const sel = marcada === k ? " selected" : "";
-    return `<div class="enam-op${sel}" data-opt="${k}" role="button" tabindex="0" aria-pressed="${marcada === k}">
-      <span class="answer-bubble${sel}" aria-hidden="true">${"ABCD"[k]}</span>
-      <span class="enam-txt">${t}</span></div>`;
-  }).join("");
-  const texto = marcada === null ? "Sin marcar" : "Marcaste " + "ABCD"[marcada];
   const ultima = enamIdx === enamCola.length - 1;
+  const pct = Math.round(100 * enamIdx / enamCola.length);
+  const opciones = p.alternativas.map((t, k) =>
+    `<button class="option-btn${marcada === k ? " selected" : ""}" data-opt="${k}">${"ABCD"[k]}. ${t}</button>`).join("");
+  const burbujas = p.alternativas.map((_, k) =>
+    `<button type="button" class="answer-bubble${marcada === k ? " selected" : ""}" data-opt="${k}" aria-pressed="${marcada === k}" aria-label="Marcar alternativa ${"ABCD"[k]}"><span>${"ABCD"[k]}</span></button>`).join("");
   root.innerHTML = `
-    <style>
-      .enam-opciones{display:flex;flex-direction:column;gap:10px;margin-top:6px}
-      .enam-op{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid #0003;border-radius:12px;cursor:pointer}
-      .enam-op.selected{background:#0001}
-      .enam-txt{font-size:16px;line-height:1.4}
-    </style>
-    <section class="card" style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-      <span class="label">Tiempo <strong id="enam-tiempo">${enamFmt(enamTiempo)}</strong></span>
-      <span class="label">${enamIdx + 1} / ${enamCola.length}</span>
-    </section>
-    <section class="card">
-      <p style="font-size:16px;line-height:1.5;margin:8px 0 14px">${p.pregunta}</p>
-      <div class="enam-opciones">${burbujas}</div>
-      <p class="label enam-estado" style="margin-top:10px">${texto}</p>
-      <button id="enam-sig" class="action-btn" type="button" style="margin-top:12px">${ultima ? "Confirmar y finalizar" : "Confirmar y siguiente →"}</button>
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+        <span class="badge">ENAM · bloque</span>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="badge" id="enam-tiempo" style="background:#F1E9D8;color:#8A6D3B">${enamFmt(enamTiempo)}</span>
+          <button class="action-btn secondary" id="enam-finalizar" style="margin:0;padding:6px 10px;font-size:12px">Finalizar ahora</button>
+        </div>
+      </div>
+      <div class="bar" style="margin-bottom:14px"><span style="width:${pct}%"></span></div>
+      <p><strong>${p.pregunta}</strong></p>
+      <div class="option-list">${opciones}</div>
+      <div class="current-answer-sheet" aria-label="Fila óptica de la pregunta actual">
+        <div class="optical-row-number"><span>Pregunta</span><strong>${enamIdx + 1}</strong></div>
+        <div class="answer-bubbles">${burbujas}</div>
+        <span class="enam-estado">${marcada === null ? "Sin marcar" : "Respuesta reflejada: " + "ABCD"[marcada]}</span>
+      </div>
+      <div style="margin-top:12px"><button id="enam-sig" class="action-btn" type="button">${ultima ? "Confirmar y finalizar" : "Confirmar y siguiente →"}</button></div>
       <p class="label" style="margin-top:10px;font-size:13px">Puedes cambiar la alternativa hasta que toques este botón. El resultado se muestra al finalizar.</p>
     </section>`;
-  root.querySelectorAll(".enam-op").forEach(b => b.addEventListener("click", () => enamMarcar(+b.dataset.opt)));
+  root.querySelectorAll(".option-btn, .answer-bubble").forEach(b => b.addEventListener("click", () => enamMarcar(+b.dataset.opt)));
   document.getElementById("enam-sig").addEventListener("click", enamConfirmar);
+  document.getElementById("enam-finalizar").addEventListener("click", () => {
+    if (confirm("¿Finalizar el simulacro ahora con el avance actual?")) enamFinalizar();
+  });
 }
 
 function enamMarcar(k) {
   if (enamConfirmadas[enamIdx]) return;
   enamMarcadas[enamIdx] = k;
-  root.querySelectorAll(".enam-op").forEach(b => {
+  root.querySelectorAll(".option-btn, .answer-bubble").forEach(b => {
     const on = +b.dataset.opt === k;
     b.classList.toggle("selected", on);
     b.setAttribute("aria-pressed", String(on));
-    const c = b.querySelector(".answer-bubble");
-    if (c) c.classList.toggle("selected", on);
   });
   const estado = root.querySelector(".enam-estado");
-  if (estado) estado.textContent = "Marcaste " + "ABCD"[k];
+  if (estado) estado.textContent = "Respuesta reflejada: " + "ABCD"[k];
 }
 
 function enamConfirmar() {
@@ -171,5 +172,4 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-  }
-    
+                         }
