@@ -32,6 +32,7 @@ function renderDashboard() {
       <div class="card"><span class="label">Normas</span><div class="value">${data.norms.length}</div></div>
       <div class="card"><span class="label">Normas prioritarias 2026</span><div class="value">${data.priorityNorms2026.length}</div></div>
       <div class="card"><span class="label">Decretos</span><div class="value">${data.decrees.length}</div></div>
+      <div class="card"><span class="label">ENAM · avance</span><div class="value">${Math.round(100*((loadProgress("enam_progreso",{contestadas:[]}).contestadas||[]).length)/1443)}%</div></div>
     </section>
     <section style="margin-bottom:16px">
       <button id="review-btn" class="action-btn">Repasar ahora →</button>
