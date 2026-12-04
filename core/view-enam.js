@@ -172,4 +172,4 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-                         }
+    }
