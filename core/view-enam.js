@@ -45,10 +45,61 @@ function renderEnam() {
   });
 }
 
+const ENAM_COLORES = ["#2a5db0","#1e7d4f","#b3261e","#c98a1b","#7a4fb3","#0f8a8a","#8a5a3c","#5b6474"];
+
+function enamEstadisticas(prog) {
+  const det = prog.detalle || {};
+  const por = {};
+  Object.keys(det).forEach(pos => {
+    const eje = enamBanco[pos].eje || "Sin eje";
+    por[eje] = por[eje] || { total: 0, ok: 0 };
+    por[eje].total++; if (det[pos]) por[eje].ok++;
+  });
+  return por;
+}
+
+function enamTorta(datos) {
+  const total = datos.reduce((a, d) => a + d.valor, 0);
+  if (!total) return `<p class="mut">Aún no hay fallos registrados.</p>`;
+  let ang = -Math.PI / 2, paths = "", leyenda = "";
+  datos.forEach((d, i) => {
+    if (d.valor === 0) return;
+    const frac = d.valor / total, a2 = ang + frac * 2 * Math.PI;
+    const x1 = 60 + 55 * Math.cos(ang), y1 = 60 + 55 * Math.sin(ang);
+    const x2 = 60 + 55 * Math.cos(a2), y2 = 60 + 55 * Math.sin(a2);
+    const grande = frac > 0.5 ? 1 : 0;
+    const col = ENAM_COLORES[i % ENAM_COLORES.length];
+    paths += frac >= 0.999
+      ? `<circle cx="60" cy="60" r="55" fill="${col}"/>`
+      : `<path d="M60 60 L${x1.toFixed(2)} ${y1.toFixed(2)} A55 55 0 ${grande} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z" fill="${col}"/>`;
+    leyenda += `<div style="display:flex;align-items:center;gap:6px;font-size:13px"><span style="width:12px;height:12px;border-radius:3px;background:${col};display:inline-block"></span>${d.eje}: ${(100 * frac).toFixed(0)} % de los fallos</div>`;
+    ang = a2;
+  });
+  return `<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+    <svg width="120" height="120" viewBox="0 0 120 120" aria-label="Fallos por eje temático">${paths}</svg>
+    <div style="display:grid;gap:4px">${leyenda}</div></div>`;
+}
+
+function enamTablaEjes(por) {
+  const filas = Object.keys(por).sort().map(e => {
+    const x = por[e], pct = Math.round(100 * x.ok / x.total);
+    return `<tr><td>${e}</td><td style="text-align:right">${x.ok} / ${x.total}</td><td style="text-align:right"><strong>${pct} %</strong></td></tr>`;
+  }).join("");
+  return `<table style="width:100%;font-size:14px;border-collapse:collapse">
+    <tr><th style="text-align:left">Eje temático</th><th style="text-align:right">Correctas</th><th style="text-align:right">% acierto</th></tr>${filas}</table>`;
+}
+
 function enamPantallaInicio() {
   clearInterval(enamTimer);
   const prog = loadProgress(ENAM_PROGRESS_KEY, { contestadas: [], aciertos: 0, intentos: 0 });
   const pct = Math.round(100 * prog.contestadas.length / enamPreguntasTotales());
+  const por = enamEstadisticas(prog);
+  const datosTorta = Object.keys(por).map(e => ({ eje: e, valor: por[e].total - por[e].ok }));
+  const bloqueEstad = Object.keys(por).length
+    ? `<section class="panel" style="margin-top:14px"><h3 class="section-title">Dónde fallas por eje temático</h3>
+         ${enamTorta(datosTorta)}
+         <div style="margin-top:12px">${enamTablaEjes(por)}</div></section>`
+    : "";
   const botones = ENAM_OPCIONES.map(n => {
     const min = Math.round(n * ENAM_SEG_POR_PREGUNTA / 60);
     return `<button type="button" class="action-btn enam-bloque" data-n="${n}" style="margin:6px 6px 6px 0">${n} preguntas · ${min} min</button>`;
@@ -62,7 +113,8 @@ function enamPantallaInicio() {
     <section class="card" style="margin-top:14px">
       <p>Elige el tamaño del bloque. Puedes cambiar la alternativa hasta confirmarla. El resultado se muestra al finalizar.</p>
       <div>${botones}</div>
-    </section>`;
+    </section>
+    ${bloqueEstad}`;
   root.querySelectorAll(".enam-bloque").forEach(b => b.addEventListener("click", () => enamIniciar(+b.dataset.n)));
 }
 
@@ -150,6 +202,8 @@ function enamFinalizar() {
     if (!prog.contestadas.includes(p._pos)) prog.contestadas.push(p._pos);
     prog.intentos += 1;
     if (r === p.correcta) { aciertos++; prog.aciertos += 1; }
+    prog.detalle = prog.detalle || {};
+    prog.detalle[p._pos] = (r === p.correcta);
   });
   saveProgress(ENAM_PROGRESS_KEY, prog);
 
