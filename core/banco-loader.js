@@ -43,7 +43,7 @@
       specialty: item.specialty || "",
       block: item.thematic_block || item.block || "",
       level: item.difficulty || item.level || "",
-      title: item.title || item.statement || "Caso SERUMS",
+      title: limpiarTitulo(item.title || item.statement || "Caso SERUMS"),
       statement: item.statement || "",
       question: item.question || item.statement || "",
       options: alternatives || [],
@@ -81,7 +81,7 @@
       specialty: row.specialty || "",
       block: row.block || "",
       level: row.level || "",
-      title: row.title || row.statement || "Pregunta SERUMS",
+      title: limpiarTitulo(row.title || row.statement || "Pregunta SERUMS"),
       statement: row.statement || "",
       question: row.question || row.statement || "",
       options: Array.isArray(options) ? options : [],
@@ -100,6 +100,11 @@
   let snapshotAt = 0;
   let snapshotPromise = null;
   const loadedProfessions = new Set();
+
+  // Solo cambia el nombre del banco en la cabecera. El identificador BQ-… se conserva.
+  function limpiarTitulo(t) {
+    return String(t || "").replace(/^Banco\s+SERUMS\b/i, "Banco SIP SERUMS APP");
+  }
 
   function isUsable(row) {
     const options = parseJson(row.options, []);
@@ -259,6 +264,3 @@
     isRemoteProfessionLoaded
   });
 })();
-
-
-
