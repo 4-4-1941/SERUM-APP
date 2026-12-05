@@ -1,7 +1,7 @@
 {
   "module_version": 1,
   "profession": "Obstetricia",
-  "total_questions": 180,
+  "total_questions": 186,
   "structural_validation": {
     "expected_alternatives": 4,
     "invalid_questions": 0,
@@ -10708,6 +10708,198 @@
         "original_answer": "B",
         "new_answer": "A"
       }
+    },
+    {
+      "canonical_id": "CI1-001",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Gestante de 34 semanas con presión arterial de 150/100 mmHg en una primera medición en el puesto de salud. ¿Qué confirma el diagnóstico de preeclampsia según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Dos lecturas elevadas tomadas al menos con 4 horas de diferencia.",
+        "La primera medición aislada.",
+        "Solo la presencia de cefalea.",
+        "Una lectura de 140/90 mmHg en reposo."
+      ],
+      "declared_answer": "A",
+      "justification": "La norma exige dos lecturas elevadas de presión arterial tomadas con al menos 4 horas de diferencia para el diagnóstico. Cita normativa: «dos lecturas de presión arterial sistólica > 140 mmHg y/o presión arterial diastólica > 90 mmHg tomadas al menos en 4 horas de diferencia».",
+      "origin": "GPC N°03-2025",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "GPC N°03-2025",
+          "profession": null,
+          "answer": "dos lecturas de presión arterial sistólica > 140 mmHg y/o presión arterial diastólica > 90 mmHg tomadas al menos en 4 horas de diferencia"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-002",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Gestante de 36 semanas con dos mediciones de 150/100 mmHg tomadas con 30 minutos de diferencia. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Confirmar preeclampsia con esas dos mediciones.",
+        "Considerar el diagnóstico solo si las dos lecturas elevadas se tomaron con al menos 4 horas de diferencia.",
+        "Esperar a la semana 40 sin nueva medición.",
+        "Descartar la hipertensión por ser dos mediciones seguidas."
+      ],
+      "declared_answer": "B",
+      "justification": "Las dos lecturas deben estar separadas por al menos 4 horas para confirmar el diagnóstico. Cita normativa: «dos lecturas de presión arterial sistólica > 140 mmHg y/o presión arterial diastólica > 90 mmHg tomadas al menos en 4 horas de diferencia».",
+      "origin": "GPC N°03-2025",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "GPC N°03-2025",
+          "profession": null,
+          "answer": "dos lecturas de presión arterial sistólica > 140 mmHg y/o presión arterial diastólica > 90 mmHg tomadas al menos en 4 horas de diferencia"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-009",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Puérpera atendida en el puesto tras el parto, a la que se administró un uterotónico preventivo. ¿Qué debe registrarse según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "El tratamiento administrado, como oxitocina, misoprostol o ergometrina.",
+        "Nada, porque el parto fue normal.",
+        "Solo el peso del recién nacido.",
+        "Solo la presión arterial."
+      ],
+      "declared_answer": "A",
+      "justification": "La norma exige marcar el tratamiento administrado para prevenir la hemorragia posparto. Cita normativa: «prevención de hemorragia post parto/aborto: marcar con una (X) el tratamiento administrado (oxitocina, misoprostol, ergometrina)».",
+      "origin": "Norma técnica de morbilidad materna extrema",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Norma técnica de morbilidad materna extrema",
+          "profession": null,
+          "answer": "prevención de hemorragia post parto/aborto: marcar con una (X) el tratamiento administrado (oxitocina, misoprostol, ergometrina)"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-010",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Se administró un uterotónico distinto de los listados en el formato de morbilidad materna extrema. ¿Qué corresponde? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "No registrarlo.",
+        "Indicar cuál se usó.",
+        "Registrar solo el costo.",
+        "Omitir el registro del tratamiento."
+      ],
+      "declared_answer": "B",
+      "justification": "Si se marca otro uterotónico, debe indicarse cuál se usó. Cita normativa: «en caso de marcar otros uterotónicos, indicar cuál se usó».",
+      "origin": "Norma técnica de morbilidad materna extrema",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Norma técnica de morbilidad materna extrema",
+          "profession": null,
+          "answer": "en caso de marcar otros uterotónicos, indicar cuál se usó"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-017",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Gestante en control prenatal en el puesto de salud. ¿Qué debe verificarse según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "La toma de sulfato ferroso, ácido fólico y calcio.",
+        "Solo la presión arterial.",
+        "Solo el peso de la gestante.",
+        "Solo si tiene antojos."
+      ],
+      "declared_answer": "A",
+      "justification": "La norma indica verificar la toma de sulfato ferroso, ácido fólico y calcio en la atención prenatal. Cita normativa: «verificar la toma de medicamentos indicados en la atención pre natal, sulfato ferroso más ácido fólico y calcio».",
+      "origin": "NTS 130-MINSA (RM 007-2019)",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "NTS 130-MINSA (RM 007-2019)",
+          "profession": null,
+          "answer": "verificar la toma de medicamentos indicados en la atención pre natal, sulfato ferroso más ácido fólico y calcio"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-020",
+      "profession": "Obstetricia",
+      "specialty": "Obstetricia",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Al registrar la atención de una puérpera, el profesional debe indicar el tratamiento administrado para prevenir la hemorragia. ¿Qué marca según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Solo el tratamiento antibiótico.",
+        "El tratamiento antiparasitario.",
+        "Ninguno, porque no hubo sangrado.",
+        "El tratamiento administrado, como oxitocina, misoprostol o ergometrina."
+      ],
+      "declared_answer": "D",
+      "justification": "La norma exige marcar el tratamiento administrado (oxitocina, misoprostol o ergometrina) para prevenir la hemorragia posparto. Cita normativa: «prevención de hemorragia post parto/aborto: marcar con una (X) el tratamiento administrado (oxitocina, misoprostol, ergometrina)».",
+      "origin": "Norma técnica de morbilidad materna extrema",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Norma técnica de morbilidad materna extrema",
+          "profession": null,
+          "answer": "prevención de hemorragia post parto/aborto: marcar con una (X) el tratamiento administrado (oxitocina, misoprostol, ergometrina)"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
     }
   ]
 }

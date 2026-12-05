@@ -1,7 +1,7 @@
 {
   "module_version": 1,
   "source": "catalogo-maestro-4-alternativas-revision.json",
-  "total_questions": 2211,
+  "total_questions": 2231,
   "total_modules": 21,
   "policy": "Índice técnico para carga selectiva por profesión. Todas las preguntas siguen en REVIEW_REQUIRED; no es una aprobación de contenido clínico ni oficial.",
   "modules": [
@@ -23,12 +23,12 @@
     {
       "profession": "Enfermería",
       "file": "enfermeria.json",
-      "total_questions": 179,
+      "total_questions": 188,
       "thematic_blocks": {
-        "Cuidado integral": 146,
-        "Gestión": 5,
+        "Cuidado integral": 148,
+        "Gestión": 7,
         "Investigación": 1,
-        "Salud pública": 17,
+        "Salud pública": 22,
         "Ética e interculturalidad": 10
       },
       "structural_validation": {
@@ -91,11 +91,11 @@
     {
       "profession": "Medicina",
       "file": "medicina.json",
-      "total_questions": 186,
+      "total_questions": 191,
       "thematic_blocks": {
-        "Cuidado integral": 156,
+        "Cuidado integral": 158,
         "Gestión": 6,
-        "Salud pública": 20,
+        "Salud pública": 23,
         "Ética e interculturalidad": 4
       },
       "structural_validation": {
@@ -142,9 +142,9 @@
     {
       "profession": "Obstetricia",
       "file": "obstetricia.json",
-      "total_questions": 180,
+      "total_questions": 186,
       "thematic_blocks": {
-        "Cuidado integral": 151,
+        "Cuidado integral": 157,
         "Gestión": 3,
         "Investigación": 1,
         "Salud pública": 12,

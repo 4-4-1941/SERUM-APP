@@ -1,7 +1,7 @@
 {
   "module_version": 1,
   "profession": "Enfermería",
-  "total_questions": 179,
+  "total_questions": 188,
   "structural_validation": {
     "expected_alternatives": 4,
     "invalid_questions": 0,
@@ -10769,6 +10769,294 @@
         "original_answer": "B",
         "new_answer": "A"
       }
+    },
+    {
+      "canonical_id": "CI1-004",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Paciente con dengue en el puesto de salud, con dolor abdominal intenso y continuo. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Clasificarlo sin signos de alarma.",
+        "Indicar solo paracetamol.",
+        "Esperar siete días para reevaluar.",
+        "Clasificarlo como signo de alarma, según la definición de la norma."
+      ],
+      "declared_answer": "D",
+      "justification": "El dolor abdominal es una de las manifestaciones que la norma considera signo de alarma en dengue. Cita normativa: «signos de alarma: se refiere a la persona que presenta una o más de las siguientes manifestaciones: dolor abdominal».",
+      "origin": "RM 175-2024-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 175-2024-MINSA",
+          "profession": null,
+          "answer": "signos de alarma: se refiere a la persona que presenta una o más de las siguientes manifestaciones: dolor abdominal"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-005",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Un adulto con dengue refiere dolor abdominal intenso y continuo, y está en el puesto sin médico. ¿Cómo debe registrarse el caso? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Como caso con signo de alarma, según la definición de la norma.",
+        "Como caso sin signo de alarma.",
+        "Como caso descartado.",
+        "Como caso pendiente de laboratorio."
+      ],
+      "declared_answer": "A",
+      "justification": "Según la definición de la norma, el dolor abdominal califica como signo de alarma. Cita normativa: «signos de alarma: se refiere a la persona que presenta una o más de las siguientes manifestaciones: dolor abdominal».",
+      "origin": "RM 175-2024-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 175-2024-MINSA",
+          "profession": null,
+          "answer": "signos de alarma: se refiere a la persona que presenta una o más de las siguientes manifestaciones: dolor abdominal"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-011",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Madre de un bebé de 4 meses en control en el puesto de salud. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Un antibiótico de amplio espectro.",
+        "Vitamina A en cápsulas diarias.",
+        "Suplementos de hierro en gotas, de acuerdo a la normatividad vigente.",
+        "Ninguna suplementación hasta el año."
+      ],
+      "declared_answer": "C",
+      "justification": "La norma indica que los bebés de 4 meses deben recibir suplementos de hierro en gotas. Cita normativa: «todos los bebés de 4 meses de edad deben recibir, de acuerdo a la normatividad vigente, los suplementos de hierro en gotas».",
+      "origin": "RM 967-2020-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 967-2020-MINSA",
+          "profession": null,
+          "answer": "todos los bebés de 4 meses de edad deben recibir, de acuerdo a la normatividad vigente, los suplementos de hierro en gotas"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-012",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Madre pregunta por qué su bebé de 6 meses necesita hierro si come bien. ¿Qué responde el profesional según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Que el hierro es para el dolor.",
+        "Que el hierro reemplaza la lactancia.",
+        "Que el hierro solo se da si hay anemia.",
+        "Que las reservas de hierro se van agotando conforme el bebé crece."
+      ],
+      "declared_answer": "D",
+      "justification": "La suplementación preventiva responde a que las reservas de hierro se agotan conforme el bebé crece. Cita normativa: «debido a que sus reservas se van agotando conforme van creciendo».",
+      "origin": "RM 967-2020-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 967-2020-MINSA",
+          "profession": null,
+          "answer": "debido a que sus reservas se van agotando conforme van creciendo"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-013",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Niño de 12 meses con esquema de vacunación incompleto en el puesto de salud. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Vacunarlo según las recomendaciones del esquema nacional de vacunación.",
+        "Esperar la siguiente campaña anual.",
+        "Vacunarlo solo si lo piden los padres.",
+        "Aplicar solo las vacunas que hay en stock."
+      ],
+      "declared_answer": "A",
+      "justification": "La norma establece que los usuarios deben ser vacunados según el esquema nacional de vacunación. Cita normativa: «todos los NAVV deben ser vacunados de acuerdo a las recomendaciones establecidas en el esquema nacional de vacunación».",
+      "origin": "RM 882-2020-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 882-2020-MINSA",
+          "profession": null,
+          "answer": "todos los NAVV deben ser vacunados de acuerdo a las recomendaciones establecidas en el esquema nacional de vacunación"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-014",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Adulto mayor de 80 años que se cayó en casa y llega al puesto de salud. ¿Cómo se considera la caída según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Como un hecho sin importancia sanitaria.",
+        "Como un evento adverso de salud en la persona adulta mayor.",
+        "Como un problema solo de transporte.",
+        "Como una enfermedad infecciosa."
+      ],
+      "declared_answer": "B",
+      "justification": "La norma incluye las caídas entre los eventos adversos de salud en la persona adulta mayor. Cita normativa: «caídas, muerte».",
+      "origin": "NTS 207-MINSA/DGIESP-2023",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "NTS 207-MINSA/DGIESP-2023",
+          "profession": null,
+          "answer": "caídas, muerte"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-015",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Recién nacido en el puesto de salud con un signo de alarma identificado en el control. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Esperar al siguiente control de la semana.",
+        "Indicar paracetamol y control en un mes.",
+        "Referirlo de inmediato al establecimiento de salud más cercano.",
+        "Hospitalizarlo en el mismo puesto."
+      ],
+      "declared_answer": "C",
+      "justification": "Ante un signo de alarma, el recién nacido debe ser referido de inmediato al establecimiento más cercano. Cita normativa: «el recién nacido debe ser referido de inmediato al establecimiento de salud más cercano».",
+      "origin": "NTS 214-MINSA/DGIESP-2024",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "NTS 214-MINSA/DGIESP-2024",
+          "profession": null,
+          "answer": "el recién nacido debe ser referido de inmediato al establecimiento de salud más cercano"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-018",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Gestión",
+      "difficulty": "Por revisar",
+      "statement": "¿Cuál es el recurso humano mínimo que la norma exige a un puesto de salud de la categoría I-1? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Un médico cirujano.",
+        "Uno o más profesionales de la salud no médico cirujano.",
+        "Dos odontólogos.",
+        "Ningún profesional, solo voluntarios."
+      ],
+      "declared_answer": "B",
+      "justification": "La categoría requiere como mínimo uno o más profesionales de la salud no médico cirujano. Cita normativa: «Recursos humanos: Uno o más profesionales de la salud no médico - cirujano.».",
+      "origin": "RM 546-2011-MINSA (NTS 021)",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 546-2011-MINSA (NTS 021)",
+          "profession": null,
+          "answer": "Recursos humanos: Uno o más profesionales de la salud no médico - cirujano."
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-019",
+      "profession": "Enfermería",
+      "specialty": "Enfermería",
+      "thematic_block": "Gestión",
+      "difficulty": "Por revisar",
+      "statement": "Un puesto de salud sin médico recibe una persona con diarrea y deshidratación. ¿Quién debe atenderla según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Nadie, hasta que llegue el médico de otra localidad.",
+        "Un técnico sin profesional a cargo.",
+        "El profesional de la salud no médico cirujano que está a cargo del puesto.",
+        "El personal administrativo."
+      ],
+      "declared_answer": "C",
+      "justification": "El puesto de salud de la categoría I-1 cuenta con un profesional de la salud no médico cirujano. Cita normativa: «Puesto de Salud, denominado también Posta de Salud (con un profesional de la salud no médico cirujano)».",
+      "origin": "RM 546-2011-MINSA (NTS 021)",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 546-2011-MINSA (NTS 021)",
+          "profession": null,
+          "answer": "Puesto de Salud, denominado también Posta de Salud (con un profesional de la salud no médico cirujano)"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
     }
   ]
 }

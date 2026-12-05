@@ -1,7 +1,7 @@
 {
   "module_version": 1,
   "profession": "Medicina",
-  "total_questions": 186,
+  "total_questions": 191,
   "structural_validation": {
     "expected_alternatives": 4,
     "invalid_questions": 0,
@@ -12196,6 +12196,166 @@
         "original_answer": "B",
         "new_answer": "C"
       }
+    },
+    {
+      "canonical_id": "CI1-003",
+      "profession": "Medicina",
+      "specialty": "Medicina",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Niño de 3 años con neumonía y sibilancias audibles. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "No usar broncodilatador en ningún caso.",
+        "Indicar solo antibiótico sin evaluar sibilancias.",
+        "Usar broncodilatador inhalado o nebulizado según la gravedad del paciente.",
+        "Derivar sin ninguna medida previa."
+      ],
+      "declared_answer": "C",
+      "justification": "Si hay broncoespasmo asociado a neumonía, se usan broncodilatadores inhalados o nebulizados según la gravedad. Cita normativa: «si existe broncoespasmo asociado a neumonía se podrá usar broncodilatadores inhalados o nebulizados de acuerdo a gravedad de paciente».",
+      "origin": "RM 1041-2019-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 1041-2019-MINSA",
+          "profession": null,
+          "answer": "si existe broncoespasmo asociado a neumonía se podrá usar broncodilatadores inhalados o nebulizados de acuerdo a gravedad de paciente"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-006",
+      "profession": "Medicina",
+      "specialty": "Medicina",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Niño de 5 años con tos prolongada y sospecha de tuberculosis, en un puesto de salud. ¿Qué corresponde según la norma? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Esperar a que la tos se resuelva.",
+        "Solicitar los exámenes necesarios según la edad, como baciloscopía en esputo o aspirado gástrico.",
+        "Indicar solo un jarabe para la tos.",
+        "Descartar tuberculosis sin exámenes."
+      ],
+      "declared_answer": "B",
+      "justification": "Ante sospecha de tuberculosis se solicitan los exámenes necesarios según la edad, como la baciloscopía o el aspirado gástrico. Cita normativa: «para los casos, en los que exista sospecha de tuberculosis (TB) se solicitarán los exámenes necesarios según la edad, como: baciloscopía en esputo o aspirado gástrico».",
+      "origin": "RM 882-2020-MINSA",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "RM 882-2020-MINSA",
+          "profession": null,
+          "answer": "para los casos, en los que exista sospecha de tuberculosis (TB) se solicitarán los exámenes necesarios según la edad, como: baciloscopía en esputo o aspirado gástrico"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-007",
+      "profession": "Medicina",
+      "specialty": "Medicina",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Adulto con tos y flema desde hace 10 días, en el puesto de salud. Según la definición operacional, ¿qué corresponde? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Identificarlo como sintomático respiratorio.",
+        "Identificarlo solo si tiene fiebre.",
+        "No identificarlo como sintomático respiratorio, porque no cumple 15 días de tos y flema.",
+        "Identificarlo sin considerar la duración."
+      ],
+      "declared_answer": "C",
+      "justification": "La definición operacional exige tos y flema por 15 días o más. Cita normativa: «Persona que presenta tos y flema por 15 días o más.».",
+      "origin": "Manual de registro y codificación, adulto 2025",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Manual de registro y codificación, adulto 2025",
+          "profession": null,
+          "answer": "Persona que presenta tos y flema por 15 días o más."
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-008",
+      "profession": "Medicina",
+      "specialty": "Medicina",
+      "thematic_block": "Salud pública",
+      "difficulty": "Por revisar",
+      "statement": "Adulto con tos y flema desde hace 15 días, sin fiebre, en el puesto de salud. ¿Qué corresponde según la definición operacional? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "No identificarlo, porque no tiene fiebre.",
+        "Esperar 30 días antes de identificarlo.",
+        "Identificarlo solo si tiene pérdida de peso.",
+        "Identificarlo como sintomático respiratorio, porque cumple 15 días de tos y flema."
+      ],
+      "declared_answer": "D",
+      "justification": "Tos y flema por 15 días o más cumple la definición operacional de sintomático respiratorio identificado. Cita normativa: «Persona que presenta tos y flema por 15 días o más.».",
+      "origin": "Manual de registro y codificación, adulto 2025",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Manual de registro y codificación, adulto 2025",
+          "profession": null,
+          "answer": "Persona que presenta tos y flema por 15 días o más."
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
+    },
+    {
+      "canonical_id": "CI1-016",
+      "profession": "Medicina",
+      "specialty": "Medicina",
+      "thematic_block": "Cuidado integral",
+      "difficulty": "Por revisar",
+      "statement": "Paciente asmático en control en el puesto de salud. ¿Qué indicación corresponde según la directiva? ¿Cuál es la conducta más adecuada?",
+      "alternatives": [
+        "Suspender el broncodilatador.",
+        "Indicar solo antibiótico.",
+        "No revisar el inhalador.",
+        "Indicarle que traiga a la consulta sus broncodilatadores inhalados de acción corta."
+      ],
+      "declared_answer": "D",
+      "justification": "La directiva indica que el paciente traiga a la consulta broncodilatadores de acción corta para prevenir ataques agudos. Cita normativa: «indicar al paciente que traiga a la consulta broncodilatadores inhalados de acción corta, a manera de prevención ante cualquier ataque agudo».",
+      "origin": "Directiva Sanitaria N° 138-MINSA/DGIESP",
+      "status": "REVIEW_REQUIRED",
+      "in_app_before_import": false,
+      "review_issues": [],
+      "source_record_count": 1,
+      "provenance": [
+        {
+          "file": null,
+          "source_id": "Directiva Sanitaria N° 138-MINSA/DGIESP",
+          "profession": null,
+          "answer": "indicar al paciente que traiga a la consulta broncodilatadores inhalados de acción corta, a manera de prevención ante cualquier ataque agudo"
+        }
+      ],
+      "catalog_source": "caso_aplicado_I1",
+      "original_five_alternatives": [],
+      "automatic_reduction": null
     }
   ]
 }
