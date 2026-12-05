@@ -5,12 +5,6 @@ const RV_INTERVALS = [1, 3, 7, 14, 30]; // días hasta el próximo repaso según
 const RV_SESSION_MAX = 15;
 const RV_PRACTICE_N = 20;
 const RV_KIND_LABEL = { repaso: "Repaso", nueva: "Práctica nueva", eje: "Práctica por eje" };
-// Muestra el banco con su nombre propio y oculta los identificadores BQ-… (solo visual; no cambia los datos).
-function rvTitulo(t) {
-  return String(t || "")
-    .replace(/\s*·\s*BQ-[0-9A-Fa-f]+/g, "")
-    .replace(/^Banco\s+SERUMS\b/i, "Banco SIP SERUMS APP");
-}
 let rvAxis = "";
 const rvLoadedCareers = new Set();
 const RV_FORMAT = { app: "SERUM-APP", version: 1 };
@@ -241,7 +235,7 @@ function rvRenderQuestion() {
     <section class="panel">
       <div class="rv-meta">${RV_KIND_LABEL[s.kind]} ${s.i + 1} de ${s.queue.length} · ${rvEsc(q.block || "")}</div>
       <div class="rv-bar"><i style="width:${Math.round((s.i / s.queue.length) * 100)}%"></i></div>
-      <h3 class="section-title" style="font-size:17px">${rvEsc(rvTitulo(q.title))}</h3>
+      <h3 class="section-title" style="font-size:17px">${rvEsc(q.title || "")}</h3>
       <p style="line-height:1.55">${rvEsc(q.statement || "")}</p>
       <p style="line-height:1.55"><strong>${rvEsc(q.question || "")}</strong></p>
       <div class="rv-opts">${opts}</div>
