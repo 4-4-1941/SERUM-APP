@@ -1,12 +1,17 @@
 /* Simulacro ENAM por bloques (core/view-enam.js).
  * Elige 20, 40, 60 o 100 preguntas. Formato: una pregunta a la vez,
  * burbujas A–D, "Sin marcar", "Confirmar y siguiente →".
- * Tiempo proporcional: 120 min para 180 preguntas (40 s por pregunta).
+ * Tiempo proporcional: 180 min (3 horas continuas) para 180 preguntas (60 s por pregunta).
  * Resultado y justificaciones al finalizar.
  */
 const ENAM_PROGRESS_KEY = "enam_progreso";
-const ENAM_OPCIONES = [20, 40, 60, 100, 180];
-const ENAM_SEG_POR_PREGUNTA = 40; // 120 min / 180 preguntas
+const ENAM_OPCIONES = [
+  { n: 20, etiqueta: "20 preguntas" },
+  { n: 40, etiqueta: "40 preguntas" },
+  { n: 60, etiqueta: "60 preguntas" },
+  { n: 180, etiqueta: "Examen completo · 180 preguntas · oficial (3 horas continuas)" }
+];
+const ENAM_SEG_POR_PREGUNTA = 60; // 180 min (3 horas continuas) / 180 preguntas
 let enamBanco = null;
 let enamCola = [];
 let enamMarcadas = [];
@@ -107,9 +112,9 @@ function enamPantallaInicio() {
   const bloqueEstad = `<section class="panel" style="margin-top:14px"><h3 class="section-title">Dónde fallas por eje temático</h3>
          ${hayDatos ? enamTorta(datosTorta) : `<p class="label">Aún no hay respuestas registradas. Completa un bloque para ver la distribución de fallos por eje.</p>`}
          ${hayDatos ? `<div style="margin-top:12px">${enamTablaEjes(por)}</div>` : ""}</section>`;
-  const botones = ENAM_OPCIONES.map(n => {
-    const min = Math.round(n * ENAM_SEG_POR_PREGUNTA / 60);
-    return `<button type="button" class="action-btn enam-bloque" data-n="${n}" style="margin:6px 6px 6px 0">${n} preguntas · ${min} min</button>`;
+  const botones = ENAM_OPCIONES.map((o, i) => {
+    const min = Math.round(o.n * ENAM_SEG_POR_PREGUNTA / 60);
+    return `<button type="button" class="action-btn enam-bloque" data-i="${i}" style="display:block;width:100%;margin:6px 0;text-align:left">${o.etiqueta} · ${min} min</button>`;
   }).join("");
   root.innerHTML = `
     <section class="grid metrics">
@@ -123,7 +128,7 @@ function enamPantallaInicio() {
     </section>
     ${bloqueBlueprint}
     ${bloqueEstad}`;
-  root.querySelectorAll(".enam-bloque").forEach(b => b.addEventListener("click", () => enamIniciar(+b.dataset.n)));
+  root.querySelectorAll(".enam-bloque").forEach(b => b.addEventListener("click", () => enamIniciar(ENAM_OPCIONES[+b.dataset.i].n)));
 }
 
 function enamIniciar(n) {
@@ -234,4 +239,4 @@ function enamFinalizar() {
     </section>
     <section class="card">${revision}</section>`;
   document.getElementById("enam-volver").addEventListener("click", enamPantallaInicio);
-          }
+}
