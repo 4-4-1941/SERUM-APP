@@ -1,204 +1,223 @@
 {
- "version": "2026-12-04",
- "criterio": "Clasificación pregunta por pregunta contra las 7 competencias de serie4.pdf (eje). Tipo: caso_aplicado si el enunciado describe paciente, persona o situación; definicion_conceptual en otro caso (regla automática). Corte: reciente = exámenes 2025-2026; historico = 2021 y 2024. Pendiente de revisión humana.",
+ "version": "2026-12-09",
+ "criterio": "Tabla de Especificaciones ASPEFAM (10 áreas). Cada pregunta del banco asignada a un área. Pendiente de revisión humana.",
  "total_preguntas": 1443,
- "peso_por_eje": {
-  "Patologías clínicas de baja complejidad": {
-   "preguntas": 461,
-   "porcentaje": 31.9
+ "banco_por_area": {
+  "Medicina": {
+   "preguntas": 303,
+   "porcentaje": 21.0
   },
-  "Patologías pediátricas de baja complejidad": {
-   "preguntas": 263,
-   "porcentaje": 18.2
+  "Pediatría": {
+   "preguntas": 325,
+   "porcentaje": 22.5
   },
-  "Patologías gineco-obstétricas": {
+  "Emergencias y críticos adultos": {
+   "preguntas": 169,
+   "porcentaje": 11.7
+  },
+  "Gineco-obstetricia": {
    "preguntas": 251,
    "porcentaje": 17.4
   },
-  "Patologías quirúrgicas": {
+  "Cirugía general": {
    "preguntas": 190,
    "porcentaje": 13.2
   },
-  "Atención inicial y emergencias": {
-   "preguntas": 139,
-   "porcentaje": 9.6
-  },
   "Salud pública": {
-   "preguntas": 136,
-   "porcentaje": 9.4
+   "preguntas": 65,
+   "porcentaje": 4.5
   },
-  "Entrevista clínica y comunicación": {
-   "preguntas": 3,
-   "porcentaje": 0.2
+  "Ciencias básicas": {
+   "preguntas": 66,
+   "porcentaje": 4.6
+  },
+  "Ética": {
+   "preguntas": 25,
+   "porcentaje": 1.7
+  },
+  "Investigación": {
+   "preguntas": 24,
+   "porcentaje": 1.7
+  },
+  "Gestión": {
+   "preguntas": 25,
+   "porcentaje": 1.7
   }
  },
- "tipo_por_eje": {
+ "tabla_oficial_por_area": {
+  "Medicina": {
+   "preguntas_del_examen": 40,
+   "porcentaje": 22.2
+  },
+  "Pediatría": {
+   "preguntas_del_examen": 34,
+   "porcentaje": 18.9
+  },
+  "Emergencias y críticos adultos": {
+   "preguntas_del_examen": 16,
+   "porcentaje": 8.9
+  },
+  "Gineco-obstetricia": {
+   "preguntas_del_examen": 30,
+   "porcentaje": 16.7
+  },
+  "Cirugía general": {
+   "preguntas_del_examen": 30,
+   "porcentaje": 16.7
+  },
   "Salud pública": {
-   "caso_aplicado": 51,
-   "definicion_conceptual": 85
+   "preguntas_del_examen": 14,
+   "porcentaje": 7.8
   },
-  "Patologías quirúrgicas": {
-   "caso_aplicado": 179,
-   "definicion_conceptual": 11
+  "Ciencias básicas": {
+   "preguntas_del_examen": 10,
+   "porcentaje": 5.6
   },
-  "Patologías pediátricas de baja complejidad": {
-   "caso_aplicado": 256,
-   "definicion_conceptual": 7
+  "Ética": {
+   "preguntas_del_examen": 2,
+   "porcentaje": 1.1
   },
-  "Patologías gineco-obstétricas": {
-   "caso_aplicado": 237,
-   "definicion_conceptual": 14
+  "Investigación": {
+   "preguntas_del_examen": 2,
+   "porcentaje": 1.1
   },
-  "Atención inicial y emergencias": {
-   "caso_aplicado": 128,
-   "definicion_conceptual": 11
-  },
-  "Patologías clínicas de baja complejidad": {
-   "caso_aplicado": 417,
-   "definicion_conceptual": 44
-  },
-  "Entrevista clínica y comunicación": {
-   "caso_aplicado": 2,
-   "definicion_conceptual": 1
-  }
- },
- "corte_por_eje": {
-  "Salud pública": {
-   "historico": 56,
-   "reciente": 80
-  },
-  "Patologías quirúrgicas": {
-   "historico": 86,
-   "reciente": 104
-  },
-  "Patologías pediátricas de baja complejidad": {
-   "historico": 130,
-   "reciente": 133
-  },
-  "Patologías gineco-obstétricas": {
-   "historico": 126,
-   "reciente": 125
-  },
-  "Atención inicial y emergencias": {
-   "historico": 65,
-   "reciente": 74
-  },
-  "Patologías clínicas de baja complejidad": {
-   "historico": 254,
-   "reciente": 207
-  },
-  "Entrevista clínica y comunicación": {
-   "historico": 1,
-   "reciente": 2
+  "Gestión": {
+   "preguntas_del_examen": 2,
+   "porcentaje": 1.1
   }
  },
  "tipo_total": {
-  "caso_aplicado": 1270,
-  "definicion_conceptual": 173
+  "caso_aplicado": 1252,
+  "definicion_conceptual": 191
  },
  "preguntas_por_examen": {
-  "05/06/2021": {
+  "Examen 05/06/2021": {
    "preguntas": 180,
    "peso": {
-    "Patologías clínicas de baja complejidad": 38.9,
-    "Atención inicial y emergencias": 6.7,
-    "Patologías quirúrgicas": 9.4,
-    "Salud pública": 7.2,
-    "Patologías gineco-obstétricas": 16.7,
-    "Patologías pediátricas de baja complejidad": 20.6,
-    "Entrevista clínica y comunicación": 0.6
+    "Medicina": 29.4,
+    "Emergencias y críticos adultos": 10.0,
+    "Cirugía general": 9.4,
+    "Ética": 1.1,
+    "Investigación": 1.7,
+    "Salud pública": 4.4,
+    "Gineco-obstetricia": 16.7,
+    "Pediatría": 25.6,
+    "Ciencias básicas": 1.1,
+    "Gestión": 0.6
    }
   },
-  "05/07/2026": {
+  "Examen 05/07/2026": {
    "preguntas": 179,
    "peso": {
-    "Atención inicial y emergencias": 11.2,
-    "Patologías gineco-obstétricas": 19.0,
-    "Patologías quirúrgicas": 12.3,
-    "Patologías pediátricas de baja complejidad": 18.4,
-    "Salud pública": 10.6,
-    "Patologías clínicas de baja complejidad": 28.5
+    "Emergencias y críticos adultos": 12.3,
+    "Gineco-obstetricia": 19.0,
+    "Cirugía general": 12.3,
+    "Pediatría": 20.1,
+    "Investigación": 3.4,
+    "Medicina": 21.2,
+    "Gestión": 1.7,
+    "Salud pública": 5.6,
+    "Ciencias básicas": 4.5
    }
   },
-  "12/10/2025": {
+  "Examen 12/10/2025": {
    "preguntas": 177,
    "peso": {
-    "Patologías quirúrgicas": 16.4,
-    "Patologías pediátricas de baja complejidad": 16.9,
-    "Patologías clínicas de baja complejidad": 28.2,
-    "Atención inicial y emergencias": 11.3,
-    "Patologías gineco-obstétricas": 14.7,
-    "Salud pública": 12.4
+    "Cirugía general": 16.4,
+    "Pediatría": 21.5,
+    "Medicina": 16.9,
+    "Emergencias y críticos adultos": 12.4,
+    "Gineco-obstetricia": 14.7,
+    "Salud pública": 5.1,
+    "Ciencias básicas": 5.6,
+    "Gestión": 3.4,
+    "Ética": 1.1,
+    "Investigación": 2.8
    }
   },
-  "12/10/2025 preinternos": {
+  "Examen 12/10/2025 preinternos": {
    "preguntas": 21,
    "peso": {
-    "Patologías clínicas de baja complejidad": 28.6,
+    "Medicina": 23.8,
     "Salud pública": 4.8,
-    "Patologías gineco-obstétricas": 23.8,
-    "Atención inicial y emergencias": 9.5,
-    "Patologías pediátricas de baja complejidad": 14.3,
-    "Patologías quirúrgicas": 19.0
+    "Gineco-obstetricia": 23.8,
+    "Emergencias y críticos adultos": 14.3,
+    "Pediatría": 14.3,
+    "Cirugía general": 19.0
    }
   },
-  "17/03/2024": {
+  "Examen 17/03/2024": {
    "preguntas": 178,
    "peso": {
-    "Patologías clínicas de baja complejidad": 33.1,
-    "Atención inicial y emergencias": 11.2,
-    "Patologías pediátricas de baja complejidad": 19.1,
-    "Patologías quirúrgicas": 9.0,
-    "Patologías gineco-obstétricas": 17.4,
-    "Salud pública": 10.1
+    "Medicina": 22.5,
+    "Emergencias y críticos adultos": 12.9,
+    "Pediatría": 23.6,
+    "Cirugía general": 9.0,
+    "Gineco-obstetricia": 17.4,
+    "Ética": 2.8,
+    "Ciencias básicas": 4.5,
+    "Gestión": 2.2,
+    "Investigación": 1.7,
+    "Salud pública": 3.4
    }
   },
-  "25/04/2021": {
+  "Examen 25/04/2021": {
    "preguntas": 180,
    "peso": {
-    "Patologías clínicas de baja complejidad": 36.1,
-    "Patologías pediátricas de baja complejidad": 16.7,
-    "Salud pública": 7.8,
-    "Patologías gineco-obstétricas": 18.3,
-    "Atención inicial y emergencias": 7.8,
-    "Patologías quirúrgicas": 13.3
+    "Medicina": 23.9,
+    "Pediatría": 22.2,
+    "Investigación": 1.1,
+    "Gineco-obstetricia": 18.3,
+    "Ciencias básicas": 5.0,
+    "Salud pública": 5.6,
+    "Emergencias y críticos adultos": 9.4,
+    "Cirugía general": 13.3,
+    "Gestión": 1.1
    }
   },
-  "26/04/2026": {
+  "Examen 26/04/2026": {
    "preguntas": 177,
    "peso": {
-    "Salud pública": 11.9,
-    "Patologías quirúrgicas": 14.7,
-    "Patologías pediátricas de baja complejidad": 18.6,
-    "Patologías gineco-obstétricas": 16.4,
-    "Atención inicial y emergencias": 10.2,
-    "Patologías clínicas de baja complejidad": 27.7,
-    "Entrevista clínica y comunicación": 0.6
+    "Gestión": 4.0,
+    "Cirugía general": 14.7,
+    "Pediatría": 22.6,
+    "Gineco-obstetricia": 16.4,
+    "Emergencias y críticos adultos": 11.9,
+    "Medicina": 15.3,
+    "Ética": 4.0,
+    "Ciencias básicas": 6.8,
+    "Investigación": 1.1,
+    "Salud pública": 3.4
    }
   },
-  "29/08/2021": {
+  "Examen 29/08/2021": {
    "preguntas": 180,
    "peso": {
-    "Patologías clínicas de baja complejidad": 33.3,
-    "Patologías gineco-obstétricas": 17.8,
-    "Patologías quirúrgicas": 16.1,
-    "Atención inicial y emergencias": 10.6,
-    "Salud pública": 6.1,
-    "Patologías pediátricas de baja complejidad": 16.1
+    "Ciencias básicas": 3.3,
+    "Medicina": 20.6,
+    "Gineco-obstetricia": 17.8,
+    "Emergencias y críticos adultos": 15.0,
+    "Cirugía general": 16.1,
+    "Salud pública": 3.9,
+    "Pediatría": 21.1,
+    "Ética": 1.7,
+    "Gestión": 0.6
    }
   },
-  "30/03/2025": {
+  "Examen 30/03/2025": {
    "preguntas": 171,
    "peso": {
-    "Atención inicial y emergencias": 8.2,
-    "Patologías clínicas de baja complejidad": 29.8,
-    "Patologías gineco-obstétricas": 18.1,
-    "Patologías pediátricas de baja complejidad": 19.9,
-    "Patologías quirúrgicas": 13.5,
-    "Salud pública": 9.9,
-    "Entrevista clínica y comunicación": 0.6
+    "Emergencias y críticos adultos": 9.4,
+    "Medicina": 17.5,
+    "Gineco-obstetricia": 18.1,
+    "Pediatría": 24.6,
+    "Cirugía general": 13.5,
+    "Salud pública": 4.7,
+    "Ciencias básicas": 6.4,
+    "Investigación": 1.8,
+    "Ética": 3.5,
+    "Gestión": 0.6
    }
   }
- },
- "confianza": "No hay confianza individual por pregunta en este archivo; todas las asignaciones están pendientes de revisión humana."
-   }
+ }
+}
